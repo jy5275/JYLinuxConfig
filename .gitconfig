@@ -4,8 +4,8 @@
 [credential]
     helper = store
 [user]
-    name = jy5275
-    email = yanjiangpku@gmail.com
+    name = ian.chiang
+    email = ian.chiang.jy@gmail.com
 
 [push]
     default = simple
